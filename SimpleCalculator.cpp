@@ -2,17 +2,26 @@
 using namespace std;
 int main() {
     double a, b;
-    cout<<"type 111000111000111000 then press enter and type any other number to exit"<<endl;
+    char o;
     while (true) {
-        cout<<"enter 2 numbers"<<endl;
-        cin>>a>>b;
-        cout<<"result of the problem"<<endl;
-        cout<<"with +: "<<a+b<<endl;
-        cout<<"with -: "<<a-b<<endl;
-        cout<<"with *: "<<a*b<<endl;
-        cout<<"with /: "<<a/b<<endl;
-        if (a == 111000111000111000) {
-            break;
+        cout<<"enter the first number"<<endl;
+        cin>>a;
+        cout<<"enter a operation, like + - / or *"<<endl;
+        cin>>o;
+        cout<<"enter the second number"<<endl;
+        cin>>b;
+        cout<<"result of the problem:"<<endl;
+        if (o == '+') {
+            cout<<a+b<<endl;
+        }
+        else if (o == '-') {
+            cout<<a-b<<endl;
+        }
+        else if (o == '/') {
+            cout<<a/b<<endl;
+        }
+        else if (o == '*') {
+            cout<<a*b<<endl;
         }
     }
     return 0;
